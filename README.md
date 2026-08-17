@@ -41,7 +41,6 @@ This project helps recruiters and job seekers by analyzing resume content agains
 │── utils/           # Matching logic & helpers
 │── README.md
 
-  <video src="RESUME-JOB MATCHER.mp4" controls width="600"></video>
 
 
 ## ⚙️ Installation & Setup
